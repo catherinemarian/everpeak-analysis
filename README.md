@@ -14,7 +14,7 @@ El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores falt
 Haz clic en el siguiente botón:
 
 [![Open In Colab](https://colab.research.google.com/drive/1ZqX5WKtxwdlvYEuVupZ_E9lDhc7G5xkI?usp=sharing)](URL_DEL_NOTEBOOK_EN_GITHUB)
-
+https://colab.research.google.com/drive/1ZqX5WKtxwdlvYEuVupZ_E9lDhc7G5xkI
 O:
 
 1. Abre el archivo `.ipynb` en GitHub
